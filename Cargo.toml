@@ -11,3 +11,4 @@ clap = { version = "4.3.1", features = ["derive"] }
 csv = "1.2.2"
 itertools = "0.10.5"
 rust_xlsxwriter = "0.41.0"
+serde = { version = "1.0", features = ["derive"] }
